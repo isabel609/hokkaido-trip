@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>北海道冬日之旅第二彈｜行程規劃</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body><main class="wrap">
+<header class="hero"><div class="eyebrow">HOKKAIDO · WINTER TRIP</div><h1>北海道冬日之旅<br>第二彈</h1><p>2/13 — 2/19　｜　登別・大沼・函館</p><div class="hero-actions"><button class="btn primary" id="addDayBtn">＋ 新增行程日</button><button class="btn" id="exportBtn">匯出備份</button><button class="btn" id="importBtn">匯入備份</button><input id="importFile" type="file" accept="application/json" hidden></div></header>
+<section class="summary"><div class="stat"><b>7 天</b><span>旅行日期</span></div><div class="stat"><b id="doneCount">0 / 11</b><span>待辦完成</span></div><div class="stat"><b>3 個地點</b><span>登別・大沼・函館</span></div></section>
+<div class="section-head"><h2>出發前待辦事項</h2><small>勾選後會自動保存</small></div><section class="todo-card"><div class="todo-list" id="todoList"></div><div class="add-row"><button class="btn" id="addTodoBtn">＋ 新增待辦</button></div></section>
+<div class="section-head"><h2>每日行程</h2><small>點日期展開查看完整時間表與每日地圖</small></div><section id="days"></section>
+<div class="footer">行程尚在規劃中 · 修改內容暫存於目前瀏覽器，要永久更新請編輯 data/trip.json</div>
+</main>
+<div class="modal-back" id="modalBack"><div class="modal"><h3 id="modalTitle">編輯行程</h3><label class="field"><span>時間</span><input id="fTime" placeholder="例如 10:00 - 11:30"></label><label class="field"><span>行程名稱</span><input id="fTitle" placeholder="輸入行程內容"></label><label class="field"><span>備註／地點／連結（可留空）</span><textarea id="fNote" placeholder="補充交通方式、地址或網址"></textarea></label><div class="modal-actions"><button class="btn" id="deleteEventBtn" style="display:none;color:#bd7777">刪除此項</button><div><button class="btn" id="cancelBtn">取消</button><button class="btn primary" id="saveBtn">儲存</button></div></div></div></div>
+<script type="module" src="js/app.js"></script></body></html>
