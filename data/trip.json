@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "meta": {
     "title": "北海道冬日之旅",
     "eyebrow": "HOKKAIDO · WINTER TRIP",
@@ -8,7 +8,7 @@
   "todos": [
     {
       "text": "預約去程凌晨 3 點、回程點機場接送",
-      "note": "確認斯堯 / willy 有沒有要一起搭"
+      "note": "需確認斯堯 / willy 有沒有要一起搭"
     },
     {
       "text": "買旅遊保險"
@@ -17,28 +17,39 @@
       "text": "買 SIM 卡／eSIM"
     },
     {
-      "text": "準備雪衣、雪鏡、滑雪手套、防摔屁墊"
+      "text": "帶雪衣、雪鏡、滑雪手套、防摔屁墊"
     },
     {
-      "text": "購買防摔屁墊"
+      "text": "買防摔屁墊"
     },
     {
       "text": "領取 JR 車票"
     },
     {
-      "text": "12/19 訂函館 JR 站 → 函館機場機場巴士",
-      "note": "Shuttle Bus - 函館機場 ~ JR函館站｜Hakodate Taxi Co., Ltd."
+      "text": "蒐集飯店收據",
+      "note": "先確認款項是付給 Booking.com 還是直接付給飯店。付給 Booking.com：列印 Booking 寄送的完整收據提交。付給當地飯店：國外訂房請確認住宿方會開立當地收據憑證，核銷時一併提供收據、Booking Confirmation（確認住宿資訊）及匯率換算單（水單、台銀行匯率表，詳見「如何報銷費用憑證」P.16 匯率如何換算）"
+    },
+    {
+      "text": "蒐集機票憑證",
+      "note": "虎航【電子機票】&【登機證存根】、星宇【電子機票】&【登機證存根】；核銷申報另需提交記載福委會抬頭／統編的【購票證明】"
+    },
+    {
+      "text": "拍團體照，報帳用"
     },
     {
       "text": "1/13 訂 14:13 道南巴士去登別溫泉",
-      "note": "國內線 2 號乘車處上車，第一瀧本前站下車｜WILLER TRAVEL"
+      "note": "國內線 2 號乘車處上車，第一瀧本前站下車｜WILLER TRAVEL - 日本高速巴士、夜行巴士、行程線上預訂站"
     },
     {
-      "text": "1/15 訂 8:03 登別 → 大沼公園 JR",
-      "note": "確認 Greenpia Onuma 飯店接駁車是否預約成功"
+      "text": "1/15 訂 8:03 登別 JR (NOBORIBETSU) → 大沼公園 JR (ONUMAKOEN)",
+      "note": "JR-EAST Train Reservation | Top Page"
     },
     {
-      "text": "1/16 訂 18:04 大沼公園 → 函館 JR"
+      "text": "確認大沼渡假村飯店接駁車有沒有預約成功",
+      "note": "預訂接駁巴士｜LiVEMAX RESORT 函館 Greenpia 大沼 [官方網站]"
+    },
+    {
+      "text": "1/16 訂 18:04 大沼公園 JR (ONUMAKOEN) → 函館 JR (HAKODATE)"
     },
     {
       "text": "2/15 跟渡假村櫃台預約 16:30 去大沼公園的接駁車"
@@ -51,11 +62,12 @@
       "title": "抵達北海道・前往登別",
       "mapPlaces": [
         "新千歲機場",
-        "Adex Inn 登別"
+        "Adex Inn 登別",
+        "泉源公園 登別"
       ],
       "events": [
         [
-          "03:00",
+          "03:00 - 04:00",
           "機場接送",
           "出發前往桃園機場"
         ],
@@ -66,8 +78,16 @@
         ],
         [
           "11:00 - 14:00",
-          "入境、領行李、領 JR 車票",
-          "國內線 B1 新千歲 JR 站領取所有 JR 車票；逛機場商店、午餐"
+          "入境、領行李、領 JR 車票、逛機場",
+          [
+            "海關入境、領行李",
+            "國內線 B1 新千歲 JR 站領取所有 JR 車票",
+            "逛國內線 2F & 3F 商店、吃午餐。2F 推薦：",
+            "- 札幌農學校｜起司蛋糕、牛奶霜淇淋、牛奶布丁 https://maps.app.goo.gl/T1g4uAxmhq2QRD1U8",
+            "- Calbee｜現炸薯條、現炸洋芋片 https://maps.app.goo.gl/sgpZ5GnePmyX45yt8",
+            "- かま栄｜魚漿麵包捲、平天（炸魚餅） https://maps.app.goo.gl/594jpQnXrBtUXYCh6",
+            "- Milk Stand 北海道興農社｜各種牧場直送鮮奶、牛奶霜淇淋 https://maps.app.goo.gl/CybuS3bAV67VPHY29?g_st=ic"
+          ]
         ],
         [
           "14:13 - 15:21",
@@ -81,35 +101,101 @@
         ],
         [
           "16:00 -",
-          "自由安排",
-          "行程待補"
+          "溫泉街散策",
+          [
+            "泉源公園｜九根鬼金棒、每三小時噴 50 分鐘的間歇泉 https://maps.app.goo.gl/3hm8VKyBMwqjJiKG8?g_st=ic",
+            "藤崎山葵園｜9:00-21:00｜山葵相關伴手禮 https://maps.app.goo.gl/hLsZbEmL79Q5xCd69?g_st=ic",
+            "日和堂｜9:00-17:30｜紅豆糰子、蕨餅、抹茶提拉米酥 https://maps.app.goo.gl/Zyr6qKfpVBnnTSHg8?g_st=ic",
+            "Milky House 登別酪農館 ミルキィーハウス｜9:00-18:00｜牛奶霜淇淋、布丁、牛奶 https://maps.app.goo.gl/3yACXU1oonyPER6g8?g_st=ic",
+            "溫泉鬼藏｜妖怪石像跟手湯 https://maps.app.goo.gl/VcW9chD82mezb5hbA?g_st=ic",
+            "湯澤神社 https://maps.app.goo.gl/YPc6JwyG7nyGucws6?g_st=ic"
+          ]
+        ],
+        [
+          "晚餐",
+          "晚餐選項（登別溫泉街）",
+          [
+            "Dosanko Pudding Soup Curry & Pudding Shop 狐温懇 KONKON｜11:00-20:00｜湯咖哩 https://maps.app.goo.gl/AePULSLp6gLqkzhy8?g_st=ic",
+            "溫泉市場｜11:30-20:00｜海鮮丼、海鮮料理 https://maps.app.goo.gl/nSyVNdSaXWSmQoiY7?g_st=ic",
+            "炭火燒烤和拉麵店 ISEKURA いせくら｜18:00-1:00 https://maps.app.goo.gl/Zyr6qKfpVBnnTSHg8?g_st=ic",
+            "PIZZERIA ASTRA｜17:00-20:00｜評分超高披薩 https://maps.app.goo.gl/XhxL79m1n1XhjuN39?g_st=ic",
+            "ゆのまちつけもり六花｜13:00-19:00｜拉麵、咖哩沾麵 https://maps.app.goo.gl/Wd4jY5TWg8x5dv6z9?g_st=ic",
+            "まま家｜17:00-20:00｜炒麵、煎餃、炸雞 https://maps.app.goo.gl/Xz3q3goP64ELju4K6?g_st=ic",
+            "北海道 BBQ NOBOJIN ノボジン｜11:30-21:00｜成吉思汗烤羊肉、鰻魚飯、壽喜燒、炸牛肉 https://maps.app.goo.gl/GzSApcJ4mQsjsZ248?g_st=ic"
+          ]
+        ],
+        [
+          "住宿",
+          "Adex Inn",
+          "可以在一樓泡湯，或是到對面的第一瀧本館泡溫泉 https://maps.app.goo.gl/WUoGDJgMGeMeHBRMA"
         ]
       ]
     },
     {
       "date": "2/14",
       "week": "日",
-      "title": "登別溫泉一日遊",
+      "title": "登別溫泉・棕熊牧場・地獄谷",
       "mapPlaces": [
         "登別溫泉街",
-        "泉源公園 登別",
-        "登別地獄谷"
+        "登別熊牧場",
+        "登別地獄谷",
+        "大湯沼展望台"
       ],
       "events": [
         [
-          "08:00",
-          "旅館早餐",
-          ""
+          "09:00 - 10:00",
+          "早餐｜adex BAKERY&CAFE",
+          "營業 8:00-22:00 https://maps.app.goo.gl/hDYrSApN41xXz6ZU8"
         ],
         [
-          "上午／下午",
-          "登別溫泉街",
-          "泉源公園"
+          "10:00",
+          "前往登山纜車山麓站搭纜車",
+          "營業 9:00-16:30 https://maps.app.goo.gl/dAxfGKqfB4h1zK36A?g_st=ic"
         ],
         [
-          "待安排",
-          "地獄谷",
-          "可依當天天氣調整停留時間"
+          "10:30 - 12:00",
+          "登別棕熊牧場",
+          "營業 9:00-16:30 https://maps.app.goo.gl/5xSGAGBo3k8WALdX9?g_st=ic"
+        ],
+        [
+          "12:00 - 14:00",
+          "搭纜車下山、溫泉街午餐",
+          [
+            "Enmaken Ramen 閻魔軒｜11:00-15:00｜拉麵 https://maps.app.goo.gl/8w25DrVetiFR8h8e8?g_st=ic",
+            "味自慢｜11:30-14:00｜拉麵 https://maps.app.goo.gl/CR8rfMak8QTCWoXP6?g_st=ic",
+            "Dosanko Pudding Soup Curry & Pudding Shop 狐温懇 KONKON｜11:00-20:00｜湯咖哩 https://maps.app.goo.gl/AePULSLp6gLqkzhy8?g_st=ic",
+            "溫泉市場｜11:30-20:00｜海鮮丼、海鮮料理 https://maps.app.goo.gl/nSyVNdSaXWSmQoiY7?g_st=ic",
+            "北登のおうどん｜11:30-15:00｜烏龍麵、豬排丼 https://maps.app.goo.gl/V4rnwdjtt8bLWGRy7?g_st=ic"
+          ]
+        ],
+        [
+          "14:00 - 17:00",
+          "漫步地獄谷",
+          [
+            "地獄谷 第 2 展望台｜附近可能有蝦夷鹿 https://maps.app.goo.gl/gXseyBE2ZXY6UnKj7?g_st=ic",
+            "登別地獄谷展望台 https://maps.app.goo.gl/UqeafLy3bYqQy3wX6?g_st=ic",
+            "鐵泉池｜地獄谷主展區木棧道盡頭 https://maps.app.goo.gl/Bbhw23b1mTaCYxQu7?g_st=ic",
+            "大湯沼遊步道 1 號 地獄谷・大湯沼 自然探勝路｜冬天下雪有可能封路，封路就去不了大湯沼 https://maps.app.goo.gl/jquwACqL9ximBXYD6?g_st=ic",
+            "Oyunuma Lookout 大湯沼展望台｜沒封路的話可走到大湯沼，評論說比地獄谷漂亮，可繞一圈走回溫泉街 https://maps.app.goo.gl/GtWKVhamokSk1BZB8?g_st=ic"
+          ]
+        ],
+        [
+          "17:00 - 19:00",
+          "晚餐選項（登別溫泉街）",
+          [
+            "Dosanko Pudding Soup Curry & Pudding Shop 狐温懇 KONKON｜11:00-20:00｜湯咖哩 https://maps.app.goo.gl/AePULSLp6gLqkzhy8?g_st=ic",
+            "溫泉市場｜11:30-20:00｜海鮮丼、海鮮料理 https://maps.app.goo.gl/nSyVNdSaXWSmQoiY7?g_st=ic",
+            "炭火燒烤和拉麵店 ISEKURA いせくら｜18:00-1:00 https://maps.app.goo.gl/Zyr6qKfpVBnnTSHg8?g_st=ic",
+            "PIZZERIA ASTRA｜17:00-20:00｜評分超高披薩 https://maps.app.goo.gl/XhxL79m1n1XhjuN39?g_st=ic",
+            "ゆのまちつけもり六花｜13:00-19:00｜拉麵、咖哩沾麵 https://maps.app.goo.gl/Wd4jY5TWg8x5dv6z9?g_st=ic",
+            "まま家｜17:00-20:00｜炒麵、煎餃、炸雞 https://maps.app.goo.gl/Xz3q3goP64ELju4K6?g_st=ic",
+            "北海道 BBQ NOBOJIN ノボジン｜11:30-21:00｜成吉思汗烤羊肉、鰻魚飯、壽喜燒、炸牛肉 https://maps.app.goo.gl/GzSApcJ4mQsjsZ248?g_st=ic"
+          ]
+        ],
+        [
+          "住宿",
+          "Adex Inn",
+          "需要買隔天早餐：超商，或樓下麵包店 https://maps.app.goo.gl/WUoGDJgMGeMeHBRMA"
         ]
       ]
     },
@@ -131,38 +217,55 @@
         ],
         [
           "07:25 - 07:37",
-          "登別溫泉巴士站 → 登別 JR 站",
+          "登別溫泉巴士站 → 登別 JR 站前巴士站",
           "飯店步行約 5 分鐘到巴士站；不須預約，單程 450 日圓。NA 車可刷 Visa Touch，其他車需現金；或前一晚請飯店協助叫計程車。巴士資訊：https://www.donanbus.co.jp/map/noboribetsu_ashiyu2/?hp_lang=tw"
         ],
         [
           "08:03 - 10:11",
           "JR｜登別 → 大沼公園",
-          ""
+          [
+            "大沼公園站地圖 https://maps.app.goo.gl/8S15qp8ks5i3E5bR6?g_st=ic",
+            "站內有置物櫃，但不知道能不能放 28 吋行李箱",
+            "放不下的話，可以去大沼國際交流廣場寄放行李 https://maps.app.goo.gl/JL93pWYDWCVsKh7N8?g_st=ic"
+          ]
+        ],
+        [
+          "10:15 - 11:10",
+          "等接駁車",
+          [
+            "活裂燒烏賊｜烤魷魚絲 https://maps.app.goo.gl/cHH9j9hnUueS86p1A?g_st=ic",
+            "大沼国定公園 https://maps.app.goo.gl/Xn6NN7NgqR7bDQi78?g_st=ic"
+          ]
         ],
         [
           "11:20 - 11:35",
           "飯店接駁｜大沼公園站 → Greenpia Onuma",
-          "免費接送巴士；出車站後右側飯店接送巴士乘車處"
+          "渡假村免費接送巴士；出車站後右側的飯店接送巴士乘車處。渡假村地圖：https://maps.app.goo.gl/HEdiFJN2KD3tBYkq6?g_st=ic"
         ],
         [
           "11:35 - 12:00",
           "Check-in、休整",
-          "辦理入住時，告知櫃台隔天要搭 16:30 接駁車去大沼公園 JR 站"
+          "辦理入住時，要跟櫃台說隔天要搭 16:30 的接駁車去大沼公園 JR 站"
         ],
         [
-          "中午",
           "午餐",
-          "待找"
+          "午餐｜渡假村餐廳",
+          "渡假村餐廳 Marimo (11:30-15:00)、Morimori (11:00-14:30)"
         ],
         [
           "下午",
-          "租借雪具、雪場活動",
-          "渡假村滑雪場入口租雪具／安全帽／雪褲"
+          "租借雪具、滑雪",
+          "渡假村滑雪場入口租雪具／安全帽／雪褲；滑到晚餐時間"
         ],
         [
           "晚上",
-          "渡假村晚餐",
+          "晚餐｜渡假村懷石料理",
           ""
+        ],
+        [
+          "晚上",
+          "渡假村溫泉",
+          "開放到晚上 12:00"
         ]
       ]
     },
@@ -178,14 +281,14 @@
       ],
       "events": [
         [
-          "早上",
-          "渡假村早餐",
+          "08:00",
+          "渡假村早餐 buffet",
           ""
         ],
         [
-          "上午 - 下午",
+          "09:00 - 下午",
           "渡假村滑雪",
-          ""
+          "滑到下午，午餐吃渡假村餐廳 Marimo (11:30-15:00)、Morimori (11:00-14:30)"
         ],
         [
           "16:30 - 16:45",
@@ -193,14 +296,29 @@
           "渡假村免費接駁巴士"
         ],
         [
+          "16:45 - 18:04",
+          "等車",
+          "附近店家大多 5 點就關門"
+        ],
+        [
           "18:04 - 18:30",
           "JR｜大沼公園 → 函館",
-          "另有 16:48 出發班次，但轉乘時間可能較緊，需再確認"
+          "有一班 16:48 出發的，但會有點危險"
         ],
         [
           "18:30 - 18:40",
-          "步行前往飯店、入住",
-          "約步行 3 分鐘；東急函館朝市 燈之湯｜https://maps.app.goo.gl/11tcW5jhrNJuf5GeA"
+          "步行前往飯店",
+          "走路約 3 分鐘；東急函館朝市 燈之湯 https://maps.app.goo.gl/11tcW5jhrNJuf5GeA"
+        ],
+        [
+          "18:40 - 19:00",
+          "Check-in、休整",
+          ""
+        ],
+        [
+          "19:00",
+          "晚餐",
+          ""
         ]
       ]
     },
@@ -212,11 +330,6 @@
         "函館山展望台"
       ],
       "events": [
-        [
-          "白天",
-          "函館行程",
-          "待補"
-        ],
         [
           "16:00",
           "函館山夜景",
@@ -255,8 +368,8 @@
         ],
         [
           "14:20 - 14:40",
-          "機場巴士｜函館 JR 站 → 函館機場",
-          ""
+          "函館 JR 站 → 函館機場",
+          "機場巴士（刷卡、現金、電子票；車費是計程車的半價）或計程車"
         ],
         [
           "18:00 - 21:40",
