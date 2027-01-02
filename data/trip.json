@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "meta": {
     "title": "北海道冬日之旅",
     "eyebrow": "HOKKAIDO · WINTER TRIP",
@@ -50,6 +50,14 @@
     },
     {
       "text": "1/16 訂 18:04 大沼公園 JR (ONUMAKOEN) → 函館 JR (HAKODATE)"
+    },
+    {
+      "text": "2/1 訂函館山上餐廳，訂 16:00",
+      "note": "Restaurant Genova レストラン ジェノバ｜只開放 1 個月內訂位"
+    },
+    {
+      "text": "2/1 訂大黑屋，訂 18:00",
+      "note": "成吉思汗大黑屋 函館五稜郭店｜開放 1 個月內訂位（2/18 晚餐）"
     },
     {
       "text": "2/15 跟渡假村櫃台預約 16:30 去大沼公園的接駁車"
@@ -277,7 +285,8 @@
         "函館大沼 Greenpia",
         "JR大沼公園站",
         "JR函館站",
-        "東急函館朝市 燈之湯"
+        "東急函館朝市 燈之湯",
+        "函館 シーポート公園"
       ],
       "events": [
         [
@@ -308,7 +317,7 @@
         [
           "18:30 - 18:40",
           "步行前往飯店",
-          "走路約 3 分鐘；東急函館朝市 燈之湯 https://maps.app.goo.gl/11tcW5jhrNJuf5GeA"
+          "走路約 3 分鐘；東急函館朝市 燈之湯，頂樓有露天溫泉 https://maps.app.goo.gl/11tcW5jhrNJuf5GeA"
         ],
         [
           "18:40 - 19:00",
@@ -317,38 +326,138 @@
         ],
         [
           "19:00",
-          "晚餐",
-          ""
+          "晚餐選項（函館車站周邊）",
+          [
+            "HAKODATE NOODLES 炎陣｜17:00-20:30｜鹽拉麵、煎餃、炒飯 https://maps.app.goo.gl/QXmmPcMGTN4oswcX6?g_st=ic",
+            "Yakitori Daikichi やきとり大吉 函館店｜17:00-22:00｜烤雞串、串燒 https://maps.app.goo.gl/Mu9SDajF9pATwYvE9?g_st=ic",
+            "Tsutsuiken ラーメン津つ井軒｜17:30-21:30｜鹽拉麵 https://maps.app.goo.gl/Ahx4XrbEoQ3Z94S9A?g_st=ic",
+            "KINGBEAR 函館駅前店 キングベア｜17:30-21:00｜湯咖哩 https://maps.app.goo.gl/BmJnLWcf3zTFYWLe6?g_st=ic",
+            "Ikasei Daimonten いか清 大門店｜17:00-23:30｜居酒屋，有魷魚刺身跟活烏賊 https://maps.app.goo.gl/wN5BvBEwv9dysWL19?g_st=ic"
+          ]
+        ],
+        [
+          "夜景",
+          "Seaport Park シーポート公園",
+          "港口邊的公園 https://maps.app.goo.gl/vhKYWYDnvJv2w1sD8?g_st=ic"
         ]
       ]
     },
     {
       "date": "2/17",
       "week": "三",
-      "title": "函館市區・函館山夜景",
+      "title": "函館元町・金森倉庫・函館山夜景",
       "mapPlaces": [
-        "函館山展望台"
+        "函館朝市",
+        "函館元町公園",
+        "金森紅磚倉庫",
+        "函館山展望台",
+        "八幡坂"
       ],
       "events": [
         [
-          "16:00",
-          "函館山夜景",
-          "建議事先確認日落時間、交通及纜車營運狀況"
+          "08:00 - 10:00",
+          "早餐｜函館朝市廣場",
+          [
+            "營業 6:00-15:00｜海鮮市場，有座位區，可以買攤販的海鮮坐著吃，或吃附近的海鮮丼飯餐廳 https://maps.app.goo.gl/PogHS7ZxaRypWsX99?g_st=ic",
+            "- 朝市食堂 二番館｜8:00-14:00 https://maps.app.goo.gl/67P12xU47Cq3QVtL8?g_st=ic",
+            "- Chamu Seafood Restaurant 朝市の味処 茶夢｜7:00-14:00 https://maps.app.goo.gl/HRYWTbezpPHFnB2a8?g_st=ic"
+          ]
+        ],
+        [
+          "10:00 - 11:30",
+          "函館元町公園",
+          [
+            "西式建築群 + 公園 https://maps.app.goo.gl/w6WSDs47caRh9W2h9?g_st=ic",
+            "- Angelique Voyage アンジェリック・ヴォヤージュ｜10:00-19:00｜超多人推的可麗餅店 https://maps.app.goo.gl/FGAM24FLtbA1TQyB6?g_st=ic",
+            "- Kikuizumi 茶房 菊泉｜10:00-17:00｜烤糰子、紅豆湯 https://maps.app.goo.gl/VjUEDTphodwergaJ9?g_st=ic"
+          ]
+        ],
+        [
+          "11:30 - 15:00",
+          "金森紅磚倉庫",
+          [
+            "營業 10:00-19:00 https://maps.app.goo.gl/FTPmXfAv5YEQmoFm6?g_st=ic",
+            "- 金森洋物館｜10:00-19:00｜商店街 https://maps.app.goo.gl/GLCRWuvcEqqNmxDe8?g_st=ic",
+            "- Lucky Pierrot Marina Suehiro branch ラッキーピエロ マリーナ末広店｜9:30-22:00｜幸運小丑，函館才有的速食店，漢堡跟蛋包飯都有人推薦 https://maps.app.goo.gl/17XXT5QPGjdaGyzD6?g_st=ic",
+            "- 星巴克 函館濱海店｜7:00-22:00｜可以看海的星巴克 https://maps.app.goo.gl/Gdia6ZfjBd3uU8JR8?g_st=ic",
+            "- Patisserie Petite Merveille プティ・メルヴィーユ 金森赤レンガ倉庫BAYはこだて店｜9:30-19:00｜起司蛋糕、布丁 https://maps.app.goo.gl/TwzB7DL4fvTZvyL96?g_st=ic",
+            "- 味噌専科 麺屋 椿 TSUBAKI SECOND｜11:00-15:00｜配料是馬鈴薯的拉麵 https://maps.app.goo.gl/PshugVDnKJU8SrTs6?g_st=ic",
+            "- Ogicurry 尾木咖喱｜11:00-15:00｜咖喱飯 https://maps.app.goo.gl/XFJBppt2kZq1tZSa8?g_st=ic"
+          ]
+        ],
+        [
+          "15:30 - 18:00",
+          "函館山纜車",
+          [
+            "要先上山卡位",
+            "- Restaurant Genova レストラン ジェノバ｜16:00-20:30｜只開放 1 個月內訂位，早到可以選靠窗位，就能吃東西配夜景 https://maps.app.goo.gl/U8jRVGGx8bKChUvc9?g_st=ic"
+          ]
+        ],
+        [
+          "18:30 - 19:00",
+          "八幡坂",
+          "日落到 22:00 有冬季點燈，坡頂可俯瞰港口與點燈的摩周丸 https://maps.app.goo.gl/wudLLEG1gtJ7T5UM9?g_st=ic"
+        ],
+        [
+          "19:30",
+          "晚餐｜牛兵衛",
+          "17:00-23:00｜壽喜燒 https://maps.app.goo.gl/8MQbptriHUYRuTBW8?g_st=ic"
         ]
       ]
     },
     {
       "date": "2/18",
       "week": "四",
-      "title": "函館自由行",
+      "title": "五稜郭・購物",
       "mapPlaces": [
-        "函館市區"
+        "五稜郭塔",
+        "五稜郭公園",
+        "函館昭和 Town Plaza",
+        "成吉思汗大黑屋 函館五稜郭店"
       ],
       "events": [
         [
-          "待安排",
-          "函館行程",
-          "行程待補"
+          "09:00 - 10:30",
+          "早餐｜Pieberry ピーベリー",
+          "營業 9:00-15:00 https://maps.app.goo.gl/6vJrsPxVYPULDk5d8?g_st=ic"
+        ],
+        [
+          "10:30 - 12:00",
+          "五稜郭塔",
+          "營業 9:00-18:00 https://maps.app.goo.gl/ZfGNNj9uNyQxX5dh9?g_st=ic"
+        ],
+        [
+          "12:00 - 13:00",
+          "五稜郭公園",
+          [
+            "營業 5:00-19:00 https://maps.app.goo.gl/LXcvfaHCn8kAHxax7?g_st=ic",
+            "- 六花亭 五稜郭店｜9:30-17:30｜門市限定的冰淇淋版萊姆葡萄夾心餅乾 https://maps.app.goo.gl/7wKMJirVbiogYMLL9?g_st=ic"
+          ]
+        ],
+        [
+          "13:00 - 14:30",
+          "午餐｜函太郎 五稜郭公園店 寿司海鮮処函太郎",
+          "11:00-21:00｜函館有名的迴轉壽司 https://maps.app.goo.gl/icgMipeCcKpyMLG3A?g_st=ic"
+        ],
+        [
+          "15:00 - 17:00",
+          "函館昭和 Town Plaza",
+          "10:00-20:00｜有 UNIQLO、GU、戶外用品、藥妝的大型商場 https://maps.app.goo.gl/EXjricVsoNymda4y8?g_st=ic"
+        ],
+        [
+          "17:00 - 18:00",
+          "SHARE STAR 函館",
+          "10:00-20:00｜三層樓的無印良品 https://maps.app.goo.gl/F9sAULsQ4dBMrtzA7?g_st=ic"
+        ],
+        [
+          "18:00 - 20:00",
+          "晚餐｜成吉思汗大黑屋 函館五稜郭店",
+          "16:00-23:30｜開放 1 個月內訂位 https://maps.app.goo.gl/1VLCeVku73oTb18d9?g_st=ic"
+        ],
+        [
+          "20:30",
+          "MaxValu 若松店",
+          "9:00-22:00｜大型超市，最後伴手禮補貨 https://maps.app.goo.gl/YcGRmicHa4PXbKmp6?g_st=ic"
         ]
       ]
     },
@@ -358,18 +467,40 @@
       "title": "函館 → 回家",
       "mapPlaces": [
         "JR函館站",
-        "函館機場"
+        "函館機場",
+        "湯倉神社",
+        "函館市熱帶植物園"
       ],
       "events": [
         [
-          "上午",
-          "函館行程",
-          "行程待補"
+          "09:00 - 10:00",
+          "早餐｜Petite Merveille Hakodate Eki-mae プティ・メルヴィーユ 函館駅前店",
+          "營業 8:30-18:00 https://maps.app.goo.gl/2SkvXXbghs6FDdzF7?g_st=ic"
         ],
         [
-          "14:20 - 14:40",
-          "函館 JR 站 → 函館機場",
+          "10:00 - 11:00",
+          "函館 JR 站 → 函館機場放行李",
           "機場巴士（刷卡、現金、電子票；車費是計程車的半價）或計程車"
+        ],
+        [
+          "11:00 - 12:00",
+          "湯倉神社",
+          "營業 8:30-17:30 https://maps.app.goo.gl/PyWF56Z5FYQwaX7FA?g_st=ic"
+        ],
+        [
+          "12:00 - 13:00",
+          "一文字拉麵 函館總本店",
+          "11:00-23:30 https://maps.app.goo.gl/HEJpXs3r6VyJVpWf7?g_st=ic"
+        ],
+        [
+          "13:00 - 15:00",
+          "函館市熱帶植物園",
+          "9:30-16:30｜看猴子泡溫泉 https://maps.app.goo.gl/H8qTCP2BFC3rtLps5?g_st=ic"
+        ],
+        [
+          "15:00",
+          "返回函館機場",
+          "報到，逛完國內線再去海關（國際線沒逛的，還很小）"
         ],
         [
           "18:00 - 21:40",
